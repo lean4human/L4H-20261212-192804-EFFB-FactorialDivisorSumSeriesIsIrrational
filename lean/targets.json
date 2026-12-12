@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192804-EFFB-FactorialDivisorSumSeriesIsIrrational",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $k$, is the following real number irrational?\n\n$$\\sum_{n=1}^{\\infty}\\frac{\\sigma_k(n)}{n!}$$",
+          "title": "Erdős–Kac conjecture on the irrationality of the factorial divisor-sum series",
+          "value": "The formal target records a single assertion for every positive exponent and fixes the positive divisors and the starting index of the series."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，下列级数的和都是无理数吗？\n\n$$\\sum_{n=1}^{\\infty}\\frac{\\sigma_k(n)}{n!}$$",
+          "title": "埃尔德什–卡茨关于约数幂和阶乘级数无理性的猜想",
+          "value": "形式化目标把所有正整数指数写成一个全称命题，并明确约数取正值、级数从一开始求和。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "Mark Kac"
+        ],
+        "locator": "The American Mathematical Monthly 60 (1953), p. 47, Problem 4518, general conjecture. Erdős, On the irrationality of certain series (1957), p. 213, gives the explicit positive-integer range.",
+        "path": "README.md",
+        "prior_credit": "Erdős posed the exponent-one case in 1952, solved by J. B. Kelly in 1953. Robert Breusch’s 1954 solution covers exponent two. Schlage-Puchta and Friedlander, Luca, and Stoiciu independently proved exponent three. Kyle Pratt proved exponent four. Tokengrinder proved the full conjecture in Lean in 2026.",
+        "revision": "0b65e7a2e9e5e1314387e8552d87fc2b0041d81e",
+        "sha256": "c5642519cbebe1e178e78d442307878fa3b17dfa8c8891225b4ebb245b392ef1"
+      },
+      "state": "preparing",
+      "target_digest": "a374c53bd8672c64b5be3f9b979159a379503c6350b743e036f8d53661799aac"
+    }
+  }
 }
