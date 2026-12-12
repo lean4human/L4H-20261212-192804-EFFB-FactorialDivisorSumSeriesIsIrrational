@@ -32,8 +32,8 @@
         "locator": "The American Mathematical Monthly 60 (1953), p. 47, Problem 4518, general conjecture. Erdős, On the irrationality of certain series (1957), p. 213, gives the explicit positive-integer range.",
         "path": "README.md",
         "prior_credit": "Erdős posed the exponent-one case in 1952, solved by J. B. Kelly in 1953. Robert Breusch’s 1954 solution covers exponent two. Schlage-Puchta and Friedlander, Luca, and Stoiciu independently proved exponent three. Kyle Pratt proved exponent four. Tokengrinder proved the full conjecture in Lean in 2026.",
-        "revision": "0b65e7a2e9e5e1314387e8552d87fc2b0041d81e",
-        "sha256": "c5642519cbebe1e178e78d442307878fa3b17dfa8c8891225b4ebb245b392ef1"
+        "revision": "a64d7e8467070a2442c4781ebdea92e18317a627",
+        "sha256": "7e9754f976d14c315c27c4c7e05cf3d9f36155fef24e7c7372d925d675c095ee"
       },
       "state": "preparing",
       "target_digest": "a374c53bd8672c64b5be3f9b979159a379503c6350b743e036f8d53661799aac"
