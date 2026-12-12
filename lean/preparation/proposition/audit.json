@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "指数一满足条件，指数零不满足条件。",
+      "clause": "positive-exponents",
+      "conclusion": "每个满足条件的指数各自给出一个无理性断言。",
+      "definitions": "大于零的整数可以且只能表示为至少为一的自然数。",
+      "dependencies": "指数的范围直接由自然数上的下界给定。",
+      "hypotheses": "将指数限制为正整数已给出全部数学假设。",
+      "nonvacuity": "每个正整数都能作为实例。最小实例是指数一。",
+      "quantifiers": "埃尔德什 1957 年的重述量化每个大于零的整数。冻结稿和 Lean 量化同一范围。",
+      "scope_and_credit": "一般猜想归保罗·埃尔德什和马克·卡茨。第 4518 题末尾另行要求证明指数二。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "下标一只有约数一，所以任一允许指数的分子都等于一。",
+      "clause": "divisor-power-sum",
+      "conclusion": "转换成实数后的分子仍是原文定义的约数幂和。",
+      "definitions": "Mathlib 对正下标的约数幂和等于该下标全部正约数逐个取幂后的和。",
+      "dependencies": "Mathlib 通过自然数的有限正约数集定义这个函数。",
+      "hypotheses": "指数由外层量词保证为正。下标由自然数加一保证为正。",
+      "nonvacuity": "每个正整数至少有约数一，因而参与求和的约数集非空。",
+      "quantifiers": "对每个正指数和每个正下标，都按相同规则计算分子。",
+      "scope_and_credit": "1953 年原页定义分子为各约数的幂之和，1957 年重述再给出相同的约数求和式。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lean 的第一项取自然数下标零，对应原文中下标一的项。约数幂和与该下标的阶乘都是一。",
+      "clause": "factorial-series",
+      "conclusion": "更换下标后，各项的顺序和数值与原文级数一致。",
+      "definitions": "分子依正下标取约数幂和，分母取同一个正下标的阶乘。",
+      "dependencies": "实数无限和对这个可求和序列给出通常的级数和。",
+      "hypotheses": "固定任一允许的指数。每项的分母都是正整数。",
+      "nonvacuity": "阶乘分母始终非零，且阶乘增长保证固定指数时级数收敛。",
+      "quantifiers": "Lean 枚举每个自然数一次。加一后恰好枚举每个正整数一次。",
+      "scope_and_credit": "1953 年第 4518 题原式的求和下限为一。Tokengrinder 对从零开始的等值级数给出证明。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "外部定理中的下标零项为零。去掉该项并从一开始编号，实数和不变。",
+      "clause": "irrational-real-sum",
+      "conclusion": "Lean 对收敛级数作无理性断言，直接对应原问的肯定答案。",
+      "definitions": "无理性表示所得实数和不能等于任何有理数。",
+      "dependencies": "Mathlib 的实数无理性作用在整个无限和上。Tokengrinder 的定理在相同定义下给出这个结论。",
+      "hypotheses": "原问与冻结目标都只要求指数为正整数。",
+      "nonvacuity": "固定指数后，多项式增长的分子除以阶乘所得级数收敛。",
+      "quantifiers": "无理性针对每个正指数各自的整个实数和。",
+      "scope_and_credit": "普拉特的定理一处理指数四。Tokengrinder 的固定声明对全部自然数指数成立，因而覆盖冻结目标的全部正整数指数。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "17cfacb6e82233df15461f480a29cf751aa6de6d7f21bb1169c310656a285e5b",
+  "repository": "lean4human/L4H-20261212-192804-EFFB-FactorialDivisorSumSeriesIsIrrational",
+  "reviewer_operation": "site-review-zJUfHh-ZglUZUN-aC8FDeErHyaTjfsyOTMrhlIE74xw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "1953 年《美国数学月刊》第 60 卷第 47 页第 4518 题在保罗·埃尔德什和马克·卡茨署名下，以“It is a natural conjecture that”引出从一开始的级数，并断言其和无理。末句将指数二列为单独求解的情形，指数一指向 1952 年第 4493 题。埃尔德什 1957 年《论某些级数的无理性》第 213 页明确将一般猜想量化到每个正整数指数。这个范围与目录第 252 题、两种语言的冻结题面和 Lean 目标一致。Friedlander、Luca 和 Stoiciu 的定理一给出指数三的无条件结论，定理二以素数元组猜想为条件。Schlage-Puchta 也无条件证明指数三，并在施因策尔假设下给出一般结论。普拉特预印本第一页的定理一给出指数四的无条件结论。这些无条件定理分别验证全称目标的具体实例。Tokengrinder 的数学说明第十一节主定理及固定提交中的同名 Lean 定理覆盖每个自然数指数。取任意正指数，去掉等于零的下标零项，再把其余下标依次改写为自然数加一，所得级数与冻结目标逐项相同。因此该外部定理无条件推出完整冻结目标。第 3 修订版把 1953 年引文登记为原始猜想，把固定提交的声明登记为已有解答。",
+  "source_digest": "7e9754f976d14c315c27c4c7e05cf3d9f36155fef24e7c7372d925d675c095ee",
+  "target_id": "proposition"
+}
