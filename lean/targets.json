@@ -24,6 +24,30 @@
           "value": "形式化目标把所有正整数指数写成一个全称命题，并明确约数取正值、级数从一开始求和。"
         }
       },
+      "review": {
+        "boundary_cases": "指数一包含在目标里，指数零在正整数范围之外。Lean 下标零对应原级数下标一，首项为一。外部定理在未平移的下标零处多出一项，该项为零，因为零的约数幂和为零且零的阶乘为一。",
+        "correspondence": {
+          "conclusion": "对每个这样的指数，所得收敛级数的实数和都是无理数。",
+          "correspondence": "Lean 中的自然数下标从零枚举。加一后按顺序恰好枚举论文从一开始的所有下标，每个下标出现一次。冻结原稿的中英题面和定义采用同一求和下限和除数。",
+          "definitions": "对每个正整数下标，Mathlib 的约数幂和把该数的每个正约数取同一个指数的幂，再将这些幂相加。阶乘取同一下标。",
+          "hypotheses": "任取至少为一的自然数作指数。用于求和的自然数先加一，因此约数幂和与阶乘都只取正整数下标。",
+          "reviewer": "site-review-zJUfHh-ZglUZUN-aC8FDeErHyaTjfsyOTMrhlIE74xw",
+          "scope": "冻结目标记录第 4518 题中提出的一般猜想。证明该命题给出对原问的肯定回答，其中包括指数为二的特例。否证该命题则回答存在正整数指数使级数和为有理数。",
+          "source_statement": "《美国数学月刊》第 60 卷第 47 页的第 4518 题刊于 1953 年，署名保罗·埃尔德什和马克·卡茨。原页写出一般猜想，随后要求证明指数为二的特例，并指回指数为一的第 4493 题。埃尔德什 1957 年第 213 页明确写出所有正整数指数。Erdős Problems 第 252 题收录这个一般猜想。"
+        },
+        "dependencies": "冻结陈述使用 Mathlib 的自然数约数幂和、阶乘、实数无限和与无理性。Tokengrinder 的结论和局部论文结果用于核实已有成果的范围。",
+        "domains": "指数取正整数，级数的数学下标及其约数也取正整数。约数幂和与阶乘在自然数中计算，再转为实数相除并求和。",
+        "evidence": {
+          "audit_sha256": "218a3ec6e71250ff9cf3d39b46499f0b5579b47121f2802a7c2ccd822f39e22e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "17cfacb6e82233df15461f480a29cf751aa6de6d7f21bb1169c310656a285e5b"
+        },
+        "nonvacuity": "每个正整数指数都满足量化条件。固定指数后，约数幂和至多为下标的指数加一次幂。这个上界除以阶乘后，相邻项之比趋于零，于是原级数收敛。首项为一，后续项均非负，所得和是实际级数的正实数和。",
+        "preparer": "site-publication-a64d7e8467070a2442c4781ebdea92e18317a627",
+        "reviewer": "site-review-zJUfHh-ZglUZUN-aC8FDeErHyaTjfsyOTMrhlIE74xw",
+        "source_sha256": "7e9754f976d14c315c27c4c7e05cf3d9f36155fef24e7c7372d925d675c095ee",
+        "target_digest": "a374c53bd8672c64b5be3f9b979159a379503c6350b743e036f8d53661799aac"
+      },
       "source": {
         "authors": [
           "Paul Erdős",
@@ -35,7 +59,7 @@
         "revision": "a64d7e8467070a2442c4781ebdea92e18317a627",
         "sha256": "7e9754f976d14c315c27c4c7e05cf3d9f36155fef24e7c7372d925d675c095ee"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a374c53bd8672c64b5be3f9b979159a379503c6350b743e036f8d53661799aac"
     }
   }
