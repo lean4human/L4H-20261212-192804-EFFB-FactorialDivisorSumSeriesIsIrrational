@@ -1,3 +1,21 @@
+# Erdős–Kac conjecture on the irrationality of the factorial divisor-sum series
+
+## Original statement
+
+For every positive integer $k$, is the following real number irrational?
+
+$$\sum_{n=1}^{\infty}\frac{\sigma_k(n)}{n!}$$
+
+## Source or original work
+
+Paul Erdős and Mark Kac, The American Mathematical Monthly 60 (1953), p. 47, Problem 4518. The positive-integer range is explicit in Erdős’s 1957 restatement, p. 213.
+
+## Definitions and assumptions
+
+For positive integers $k$ and $n$, let $\sigma_k(n)=\sum_{d\mid n,\ d>0} d^k$ be the sum of the $k$th powers of the positive divisors of $n$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
