@@ -25,7 +25,7 @@ open scoped Nat BigOperators Topology ArithmeticFunction.sigma
 noncomputable section
 
 /-!
-# Elementary prerequisites and the factorial tail
+Elementary prerequisites and the factorial tail
 
 Rationality forces late factorial multiples to be integers, the divisor-sum
 factorial series converges, an eventually integral null sequence is eventually
@@ -342,7 +342,7 @@ theorem tendsto_tailErr (k : ℕ) : Tendsto (tailErr k) atTop (𝓝 0) := by
     (tendsto_atTop_add_const_right _ 1 (tendsto_natCast_atTop_atTop (R := ℝ)))
 
 /-!
-# Divisor-phase means along arithmetic progressions
+Divisor-phase means along arithmetic progressions
 
 Over one period the congruence `d | Q*j+A` has `gcd(d,Q)` solutions when that
 gcd divides `A`, so each reciprocal-divisor term has mean `gcd(d,Q)/d^(k+1)`.
@@ -589,7 +589,7 @@ theorem isolated_shift_not_tendsto_zero {k : ℕ} (hk : 0 < k)
     (summable_meanTerm hk hQ (A + r i₀)).le_tsum 1 fun d _ => (meanTerm_bounds hQ _ d).1
 
 /-!
-# The dilation grid, the final-order survivor, and the forced zero limit
+The dilation grid, the final-order survivor, and the forced zero limit
 
 The dimension `k`, radix `k+2`, factorial spacing and all grid coordinates
 remain symbolic; the grid has pairwise coprime multipliers, positive shifts,
@@ -997,7 +997,7 @@ theorem tendsto_survivor_of_rational {k : ℕ} (hk : 0 < k)
     hmain.sub ((tendsto_survivor_rescaling k).comp hP)
 
 /-!
-# Irrationality of the divisor-sum factorial series in every positive degree
+Irrationality of the divisor-sum factorial series in every positive degree
 
 The final shift at the zero vertex is unique and its coefficient is nonzero,
 so rationality would force the actual fixed-grid survivor to tend to zero.
@@ -1034,7 +1034,7 @@ theorem irrational_alpha_pos {k : ℕ} (hk : 0 < k) : Irrational (alpha k) := by
     (by simpa only [Nat.add_comm] using tendsto_survivor_of_rational hk hx A hA)
 
 /-!
-# The zero-degree factorial divisor series
+The zero-degree factorial divisor series
 
 Degree zero is treated using positivity and decay of the actual scaled
 factorial tail. No progression-mean assertion at degree zero is used.
@@ -1063,7 +1063,7 @@ theorem irrational_alpha_zero : Irrational (alpha 0) := by
   exact (scaledTail_pos_of_pos 0 n (by omega)).ne' hn
 
 /-!
-# Erdős problem 252: every natural divisor-sum exponent
+Erdős problem 252: every natural divisor-sum exponent
 
 The positive degrees use the fixed coprime dilation grid and its isolated
 shift. Degree zero uses a direct positive factorial-tail estimate.
